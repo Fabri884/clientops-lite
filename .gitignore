@@ -1,0 +1,13 @@
+# Salesforce DX
+.sfdx/
+.localdevserver/
+node_modules/
+.env
+*.log
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
