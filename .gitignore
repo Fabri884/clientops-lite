@@ -11,3 +11,8 @@ node_modules/
 # OS
 .DS_Store
 Thumbs.db
+# Temporary retrieve folders
+retrieve_output/
+retrieve_temp/
+retrieved_fields/
+retrieve_expanded/
